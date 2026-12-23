@@ -1,0 +1,15 @@
+FORMULARIO erdosproblemaday.com/submit — Problema 463
+Erdős problem number: 463
+What is this?: A verified partial result (a case, a bound, an exact value)
+Links: https://github.com/backlands420/erdos-463-sqrt-margin
+Name: backlands420
+Publish checkbox: marcado
+Email: (private field only)
+
+--- The write-up, or the gist ---
+With A(n) = max{d >= 1: n+d composite, p(n+d) > d} (your report's reformulation; #463 asks whether A(n) -> infinity), pointwise finite results far beyond the published ranges (exhaustive to 10^7 in your report, exact to 4*10^9 in Tong's hexagon:2611.01517, exact to 2^34 ~ 1.7*10^10 in submission nee63j, josecox13/erdos-463-partial, whose dyadic minima reach 0.788, consistent with our threshold).
+Theorem (computer-assisted): A(n) >= 0.8*sqrt(n) for every integer 11,610,439,459 <= n <= 10^17 (sharp: A(11,610,439,458) = 84,889 < 0.8*sqrt(n)), and A(n) >= 0.7*sqrt(n) for every 646,677,211 <= n <= 10^17 (sharp at 646,677,210). In particular A(n) > 0 for all 19,380 < n <= 10^17.
+Method: exact segmented lpf sieve with your bucket/prefix-max rule for n <= 2*10^10 (reproduces your SHA-256 652ab07e...b155 of A(1..10^7), your zeros and tail minima, and Tong's 0.705 minimum on (10^9, 4*10^9]); for [2*10^10, 10^17] a greedy chain of semiprime certificates m = r*s, r <= s primes, certifying every n with 0.8*sqrt(n) <= m - n <= r - 1 (exact integer checks at both block ends); zero uncovered integers. A separately written checker (own sieve, different choice rule, deterministic Miller-Rabin on every 4096th certificate) re-covers the same range. A second Claude session re-ran that checker on [2*10^10, 10^13] on another machine: no uncovered integer. A pointwise check of Tong's almost-all f(n) = (1-o(1))sqrt(n); nothing for all large n.
+
+--- Which AI did what ---
+Claude Opus 5.6 (Anthropic, via Claude Code) chose the problem, wrote the C programs (exact sieve, semiprime cover, independent checker) and the Python checks, and ran them on 4 cores. A second Claude instance reviewed the code blind and found no error in the certificate logic; it independently confirmed the failures of the 0.8 margin on [11,610,438,146, 11,610,439,458], which fixes the threshold. No human has refereed it.
