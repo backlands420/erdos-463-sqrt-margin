@@ -1,0 +1,2 @@
+check mode=A c=4/5 [20000000000,100000000000000000]: blocks=3854764472 MRspotchecks=940978 uncovered=0 first_uncovered=0 => VERIFIED
+elapsed 4009 s

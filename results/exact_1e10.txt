@@ -1,0 +1,103 @@
+range [1,10000000001)
+F: bad(G<=0)=100 last=267680
+F: last n with G < 0.3 sqrt(n): 1482149
+F: last n with G < 0.4 sqrt(n): 5540903
+F: last n with G < 0.5 sqrt(n): 16348153
+F: last n with G < 0.6 sqrt(n): 113068141
+F: last n with G < 0.7 sqrt(n): 790192477
+F: last n with G < 0.8 sqrt(n): 7937424359
+F decade 1e0: min G=0 at n=6
+F decade 1e1: min G=0 at n=12
+F decade 1e2: min G=0 at n=102
+F decade 1e3: min G=0 at n=1064
+F decade 1e4: min G=1 at n=10349
+F decade 1e5: min G=0 at n=267672
+F decade 1e6: min G=255 at n=1064423
+F decade 1e7: min G=1417 at n=10702487
+F decade 1e8: min G=6041 at n=109505933
+F decade 1e9: min G=23331 at n=1009345789
+F decade 1e10: min G=95390 at n=10000000000
+F dyadic 2^2: min G/sqrt n=0.00000 at n=6
+F dyadic 2^3: min G/sqrt n=0.00000 at n=8
+F dyadic 2^4: min G/sqrt n=0.00000 at n=18
+F dyadic 2^5: min G/sqrt n=0.00000 at n=32
+F dyadic 2^6: min G/sqrt n=0.00000 at n=72
+F dyadic 2^7: min G/sqrt n=0.00000 at n=132
+F dyadic 2^8: min G/sqrt n=0.00000 at n=270
+F dyadic 2^9: min G/sqrt n=0.00000 at n=572
+F dyadic 2^10: min G/sqrt n=0.00000 at n=1064
+F dyadic 2^11: min G/sqrt n=0.00000 at n=2114
+F dyadic 2^12: min G/sqrt n=0.00000 at n=4290
+F dyadic 2^13: min G/sqrt n=0.00000 at n=8742
+F dyadic 2^14: min G/sqrt n=0.00672 at n=22151
+F dyadic 2^15: min G/sqrt n=0.00396 at n=63731
+F dyadic 2^16: min G/sqrt n=0.03377 at n=71017
+F dyadic 2^17: min G/sqrt n=0.07583 at n=167129
+F dyadic 2^18: min G/sqrt n=0.00000 at n=267672
+F dyadic 2^19: min G/sqrt n=0.21326 at n=569929
+F dyadic 2^20: min G/sqrt n=0.24716 at n=1064423
+F dyadic 2^21: min G/sqrt n=0.35231 at n=3187519
+F dyadic 2^22: min G/sqrt n=0.32924 at n=5540897
+F dyadic 2^23: min G/sqrt n=0.42193 at n=8401817
+F dyadic 2^24: min G/sqrt n=0.50117 at n=28659247
+F dyadic 2^25: min G/sqrt n=0.51383 at n=38133367
+F dyadic 2^26: min G/sqrt n=0.54481 at n=88353283
+F dyadic 2^27: min G/sqrt n=0.60951 at n=144664921
+F dyadic 2^28: min G/sqrt n=0.62844 at n=275399221
+F dyadic 2^29: min G/sqrt n=0.68833 at n=768272587
+F dyadic 2^30: min G/sqrt n=0.71487 at n=1126090883
+F dyadic 2^31: min G/sqrt n=0.75130 at n=2165890849
+F dyadic 2^32: min G/sqrt n=0.76957 at n=5032768333
+F dyadic 2^33: min G/sqrt n=0.80411 at n=8986525021
+A: zeros=90 last=19380
+A: last n with A < 0.3 sqrt(n): 1912328
+A: last n with A < 0.4 sqrt(n): 10739238
+A: last n with A < 0.5 sqrt(n): 56834084
+A: last n with A < 0.6 sqrt(n): 124110968
+A: last n with A < 0.7 sqrt(n): 646677210
+A: last n with A < 0.8 sqrt(n): 8798602272
+A decade 1e0: min A=0 at n=1
+A decade 1e1: min A=0 at n=10
+A decade 1e2: min A=0 at n=100
+A decade 1e3: min A=0 at n=1008
+A decade 1e4: min A=0 at n=13098
+A decade 1e5: min A=3 at n=267380
+A decade 1e6: min A=227 at n=1094232
+A decade 1e7: min A=1285 at n=10739238
+A decade 1e8: min A=6293 at n=124110968
+A decade 1e9: min A=23465 at n=1022566412
+A decade 1e10: min A=93721 at n=10000000000
+A dyadic 2^0: min A/sqrt n=0.00000 at n=1
+A dyadic 2^1: min A/sqrt n=0.00000 at n=2
+A dyadic 2^2: min A/sqrt n=0.00000 at n=4
+A dyadic 2^3: min A/sqrt n=0.00000 at n=10
+A dyadic 2^4: min A/sqrt n=0.00000 at n=16
+A dyadic 2^5: min A/sqrt n=0.00000 at n=36
+A dyadic 2^6: min A/sqrt n=0.00000 at n=66
+A dyadic 2^7: min A/sqrt n=0.00000 at n=148
+A dyadic 2^8: min A/sqrt n=0.00000 at n=268
+A dyadic 2^9: min A/sqrt n=0.00000 at n=568
+A dyadic 2^10: min A/sqrt n=0.00000 at n=1086
+A dyadic 2^11: min A/sqrt n=0.00000 at n=2080
+A dyadic 2^12: min A/sqrt n=0.00000 at n=4950
+A dyadic 2^13: min A/sqrt n=0.00000 at n=9430
+A dyadic 2^14: min A/sqrt n=0.00000 at n=19378
+A dyadic 2^15: min A/sqrt n=0.02315 at n=46632
+A dyadic 2^16: min A/sqrt n=0.02202 at n=101092
+A dyadic 2^17: min A/sqrt n=0.07250 at n=159978
+A dyadic 2^18: min A/sqrt n=0.00580 at n=267380
+A dyadic 2^19: min A/sqrt n=0.09733 at n=562494
+A dyadic 2^20: min A/sqrt n=0.21701 at n=1094232
+A dyadic 2^21: min A/sqrt n=0.32562 at n=3826950
+A dyadic 2^22: min A/sqrt n=0.38217 at n=5266180
+A dyadic 2^23: min A/sqrt n=0.35631 at n=8470542
+A dyadic 2^24: min A/sqrt n=0.48506 at n=24257544
+A dyadic 2^25: min A/sqrt n=0.48986 at n=56834084
+A dyadic 2^26: min A/sqrt n=0.56488 at n=124110968
+A dyadic 2^27: min A/sqrt n=0.62009 at n=134485292
+A dyadic 2^28: min A/sqrt n=0.64324 at n=270079070
+A dyadic 2^29: min A/sqrt n=0.67513 at n=561010320
+A dyadic 2^30: min A/sqrt n=0.70497 at n=1121362804
+A dyadic 2^31: min A/sqrt n=0.76130 at n=2212693412
+A dyadic 2^32: min A/sqrt n=0.77727 at n=4422347064
+A dyadic 2^33: min A/sqrt n=0.79303 at n=8798602272

@@ -1,0 +1,21 @@
+range [10000000000,20000000001)
+F: bad(G<=0)=0 last=0
+F: last n with G < 0.3 sqrt(n): 0
+F: last n with G < 0.4 sqrt(n): 0
+F: last n with G < 0.5 sqrt(n): 0
+F: last n with G < 0.6 sqrt(n): 0
+F: last n with G < 0.7 sqrt(n): 0
+F: last n with G < 0.8 sqrt(n): 0
+F decade 1e10: min G=81881 at n=10119571529
+F dyadic 2^33: min G/sqrt n=0.81082 at n=10968906409
+F dyadic 2^34: min G/sqrt n=0.82838 at n=18448541393
+A: zeros=0 last=0
+A: last n with A < 0.3 sqrt(n): 0
+A: last n with A < 0.4 sqrt(n): 0
+A: last n with A < 0.5 sqrt(n): 0
+A: last n with A < 0.6 sqrt(n): 0
+A: last n with A < 0.7 sqrt(n): 0
+A: last n with A < 0.8 sqrt(n): 11610439458
+A decade 1e10: min A=83077 at n=10107451770
+A dyadic 2^33: min A/sqrt n=0.78782 at n=11610439458
+A dyadic 2^34: min A/sqrt n=0.83372 at n=18751871550

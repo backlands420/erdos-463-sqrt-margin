@@ -1,0 +1,2 @@
+mode=A c=4/5 range=[10000000000,100000000000000000] chunks=256 K=64
+steps=3855413903 fails=1313 firstfail=11610438146 lastfail=11610439458 fullscans=1313 maxscan=3744 minadv/sqrt=0.0000 hash=1cf208438ca97033
