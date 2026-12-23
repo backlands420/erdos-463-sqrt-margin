@@ -45,7 +45,8 @@ appear pointwise.
   and every 4096th certificate re-tested by deterministic Miller–Rabin (12 prime bases). It re-covers [2·10^10, 10^17] with its own chain of 3,854,764,472 blocks and no uncovered integer (`results/check_A.txt`).
 * **Second session** (another Claude session, on another machine): it re-ran `checks/check.c` (threads removed, otherwise
   unchanged) on [2·10^10, 10^13]: 46,779,137 blocks, no uncovered integer (`results/check_A_second_session_1e13.txt`).
-  The full range to 10^17 is being re-run; its log will be added.
+  It then re-ran the full range [2·10^10, 10^17] (245 min): no uncovered integer (`results/check_A_second_session_full.txt`). Its block
+  counter is a 32-bit int and printed −440,202,824, which is 3,854,764,472 − 2^32, the same block count as above.
 * **Python checks from the definition** (`checks/brute_check.py`): brute-force A(n) for small n, the known zeros,
   and random spot checks n ∈ [10^11, 10^17] with Miller–Rabin.
 
